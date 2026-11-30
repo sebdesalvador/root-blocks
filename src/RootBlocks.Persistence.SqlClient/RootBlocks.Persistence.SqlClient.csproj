@@ -30,7 +30,7 @@
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Microsoft.Data.SqlClient" Version="7.1.2" />
+        <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
         <PackageReference Include="MinVer" Version="8.0.0" PrivateAssets="All" />
     </ItemGroup>
 
